@@ -1,4 +1,7 @@
 # Gia Sư Online — Brand Kit v1.0.0
+
+> **Tải toàn bộ tài nguyên:** [Gia-Su-Online-Brand-Kit-v1.0.0.zip](Gia-Su-Online-Brand-Kit-v1.0.0.zip) chứa 138 tệp. Giải nén để có thư mục `gst-brand-kit/` với đầy đủ logo, font, token và tài liệu theo cấu trúc bên dưới. Các file PDF, Markdown và logo chính cũng có thể xem riêng ngay tại root repository.
+
 **Ngày phát hành:** 26/12/2026 | **Trạng thái:** Bộ tài nguyên thiết kế sẵn sàng tích hợp thử nghiệm, chờ phê duyệt thương hiệu chính thức.
 
 Đây là bộ nhận diện của nền tảng gia sư AI GST, được chuẩn hóa từ concept đã chọn. Không phụ thuộc hình ảnh raster AI trong các file logo: tất cả logo SVG gồm đường vector, chữ đã outline; PNG được xuất trực tiếp từ SVG.
